@@ -1,16 +1,61 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Lucas Figueiredo
 
-<!--
-**lucasFigueireDom/lucasFigueireDom** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Estudante de Engenharia de Software  
+🎓 Cursando **Engenharia de Software na Descomplica Faculdade**  
+🏢 Atualmente trabalhando no **Valor Econômico / Editora Globo**  
 
-Here are some ideas to get you started:
+Sou apaixonado por tecnologia e desenvolvimento de software.  
+Estou constantemente estudando e desenvolvendo projetos para aprimorar minhas habilidades em programação, versionamento de código e construção de aplicações modernas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Sobre mim
+- Estudando **JavaScript, Git, desenvolvimento web e arquitetura de software**
+- Objetivo: me tornar um desenvolvedor de software cada vez mais completo
+- Sempre buscando aprender novas tecnologias e construir projetos práticos
+
+## Hobbies
+
+Quando não estou estudando tecnologia ou programando, gosto de:
+
+- 🎸 Tocar violão
+- ⚽ Jogar futebol (salão e society)
+- 🐱 Passar tempo com minhas duas gatas, pelas quais sou completamente apaixonado
+
+---
+
+## 🛠 Tecnologias e Ferramentas
+
+![HTML](https://img.shields.io/badge/HTML-HTML5-orange?style=for-the-badge&logo=html5)
+![CSS](https://img.shields.io/badge/CSS-CSS3-blue?style=for-the-badge&logo=css3)
+![JavaScript](https://img.shields.io/badge/JavaScript-JS-yellow?style=for-the-badge&logo=javascript)
+![Git](https://img.shields.io/badge/Git-Version%20Control-red?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GitHub-Repositories-black?style=for-the-badge&logo=github)
+
+## 📊 Estatísticas do GitHub
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=lucasFigueireDom&show_icons=true&theme=tokyonight)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lucasFigueireDom&layout=compact&theme=tokyonight)
+
+---
+
+## 📚 Atualmente estudando
+
+- JavaScript avançado POO
+- Estruturas de dados
+- APIs
+- Boas práticas de desenvolvimento
+- Arquitetura de software
+- UX/UI Design Thinking
+
+---
+
+## 🌎 Bora tomar um café?
+
+- 💼 LinkedIn: https://www.linkedin.com/in/lucas-silva-298138114/
+- 📧 Email: lucasfigueiredo1721@gmail.com
+
+---
+
+⭐ Obrigado por visitar meu perfil!
